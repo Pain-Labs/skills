@@ -14,10 +14,13 @@ Keep the output compact and use this structure:
 What the user was trying to accomplish.
 
 ## State
-What is already done and the current working state.
+The current working state in one compact snapshot.
 
 ## Decision Path
 The important reasoning path: options considered, experiments or approaches tried, what was rejected, why it was rejected, and why the current direction was chosen.
+
+## Todo
+Show the task progression, including both completed and incomplete work. Use checkboxes when appropriate so the user can immediately see what is done and what remains.
 
 ## Blockers
 Only unresolved issues that still matter.
