@@ -1,0 +1,5 @@
+interface:
+  display_name: "Recall Me"
+  short_description: "Recover context and re-enter flow"
+policy:
+  allow_implicit_invocation: false
