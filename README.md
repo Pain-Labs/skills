@@ -1,0 +1,21 @@
+# Pain Labs Skills
+
+A small collection of focused agent skills.
+
+## Skills
+
+### Recall Me
+
+Reconstruct the minimum context a person needs to re-enter flow after an interrupted AI session.
+
+Core output:
+
+- Goal
+- State
+- Decision Path
+- Blockers
+- Next
+
+The emphasis is not on producing a full session summary. The emphasis is on recovering the reasoning path that led to the current state, so the user can resume work without repeating old investigation or reopening rejected directions.
+
+See `skills/recall-me/`.
