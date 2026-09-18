@@ -2,6 +2,22 @@
 
 A small collection of focused agent skills.
 
+## Claude Code
+
+Add this repository as a plugin marketplace:
+
+```bash
+claude plugin marketplace add Pain-Labs/skills
+```
+
+Install the plugin:
+
+```bash
+claude plugin install pain-labs-skills@pain-labs-skills
+```
+
+The bundled skills are then available under the `pain-labs-skills` namespace.
+
 ## Skills
 
 ### Recall Me
