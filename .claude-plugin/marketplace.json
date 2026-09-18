@@ -1,0 +1,15 @@
+{
+  "name": "pain-labs-skills",
+  "owner": {
+    "name": "Pain Labs",
+    "url": "https://github.com/Pain-Labs"
+  },
+  "description": "Agent skills from Pain Labs.",
+  "plugins": [
+    {
+      "name": "pain-labs-skills",
+      "source": "./",
+      "description": "Focused agent skills from Pain Labs."
+    }
+  ]
+}

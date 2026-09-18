@@ -1,0 +1,8 @@
+{
+  "name": "pain-labs-skills",
+  "description": "Focused agent skills from Pain Labs.",
+  "author": {
+    "name": "Pain Labs"
+  },
+  "repository": "https://github.com/Pain-Labs/skills"
+}
