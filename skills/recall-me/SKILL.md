@@ -1,7 +1,7 @@
 ---
 name: recall-me
 description: Reconstruct the minimum context needed to resume an interrupted AI session and re-enter flow quickly.
-disable-model-invocation: true
+disable-model-invocation: false
 ---
 
 Reconstruct enough self-contained context for the user to resume work immediately, assuming earlier conversation context may be unavailable.
